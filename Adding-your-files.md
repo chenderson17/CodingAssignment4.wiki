@@ -15,6 +15,12 @@ When adding your documents to the page, please follow the naming conventions (wh
 `git branch`
 >  This command will tell you what branch you're on, and what branches you have a local copy of. 
 
+`git add .`
+>  This command will make sure all of changes are stage for commit
+
+`git commit -m "write a short commit message"
+>  This will officiate your changes
+
 `git switch <YourBranchName>`
 >  This command will make sure you're on the correct branch, before you push to GitHub.
 
@@ -48,4 +54,4 @@ THEN place your new images folder inside of the main images directory/folder. Fr
 - Also, don't forget to update the `src=""` attribute of your `<img>` tags.
 - Update the index.html page to point to your recipe.
 - Update your recipe page to point to index.html
-- Make sure you update the validation screenshot
+- Make sure you update the validation screenshot of our index.html page!
