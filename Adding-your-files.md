@@ -54,4 +54,4 @@ THEN place your new images folder inside of the main images directory/folder. Fr
 - Also, don't forget to update the `src=""` attribute of your `<img>` tags.
 - Update the index.html page to point to your recipe.
 - Update your recipe page to point to index.html
-**- Make sure you update the validation screenshot of our index.html page!**
+- **Make sure you update the validation screenshot of our index.html page!**
