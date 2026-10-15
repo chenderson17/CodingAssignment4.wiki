@@ -1,4 +1,4 @@
-# Welcome to the CodingAssignment4 wiki!
+# Adding your files to the repo
 
 When adding your documents to the page, please follow the naming conventions (which includes folder names and organization information) below! Make sure you create a feature branch, and name it whatever you want. When you push your branch to GitHub, make sure you push using the same name to create a remote repository. Then, you can come over here to GitHub to create a pull request! Make sure you use the following commands:
 
