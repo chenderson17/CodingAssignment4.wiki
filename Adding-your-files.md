@@ -44,5 +44,8 @@ THEN place your new images folder inside of the main images directory/folder. Fr
 ##
 #### Remember
 - Be sure to **use all lower case, and hyphens**. Not under_score nor camelCase. 
-- Don't forget to update the address of your CSS file in your meta tag.
+- Don't forget to update the address of your CSS files and images throughout your html page.
 - Also, don't forget to update the `src=""` attribute of your `<img>` tags.
+- Update the index.html page to point to your recipe.
+- Update your recipe page to point to index.html
+- Make sure you update the validation screenshot
