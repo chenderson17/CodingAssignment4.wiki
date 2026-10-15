@@ -20,7 +20,8 @@ When adding your documents to the page, please follow the naming conventions (wh
 `git push origin <YourBranchName>`
 >  This command will create a branch on GitHub, with all of your changes.
 
-Here's the naming conventions we'll follow.
+
+# Here's the naming conventions we'll follow.
 ## HTML
 - [ ] For your recipe HTML page. Rename it as such: `index.html` > `[Firstnameletter]-[dish].html`
 
